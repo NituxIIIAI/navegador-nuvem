@@ -1,0 +1,14 @@
+{
+  "name": "CloudPilot",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "chromium",
+  "workspaceFolder": "/workspace",
+  "postStartCommand": "python3 /workspace/painel.py &",
+  "forwardPorts":,
+  "portsAttributes": {
+    "3000": {
+      "label": "CloudPilot Navegador",
+      "visibility": "public"
+    }
+  }
+}
