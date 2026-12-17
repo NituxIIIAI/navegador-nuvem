@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  chromium:
+    image: lscr.io/linuxserver/chromium:latest
+    shm_size: "2gb"
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./workspace:/workspace
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Sao_Paulo
+      - CUSTOM_USER=Nitux AI
+      - PASSWORD=Alibaba1234567#
+      - CHROME_CLI=--remote-debugging-port=9222 --no-sandbox --disable-dev-shm-usage
